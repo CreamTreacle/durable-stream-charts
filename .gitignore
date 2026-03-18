@@ -1,0 +1,11 @@
+.next
+.next-dev
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist
+coverage
+*.tsbuildinfo
+.DS_Store
